@@ -1,12 +1,19 @@
 #!/usr/bin/make -f
 # -*- makefile -*-
 
+include /usr/share/dpkg/pkg-info.mk
+
 export DH_VERBOSE=1
 export PYBUILD_NAME=katversion
-export KATVERSION_FORCE_VERSION=1.3
 export PYBUILD_TEST_ARGS={dir}/katversion/test
 # Set the test runner to pytest
 export PYBUILD_TEST_RUNNER=pytest
 
 %:
 	dh $@ --with python3 --buildsystem=pybuild
+
+# Release tarballs have no git history or PKG-INFO, so katversion would report
+# 0.0+unknown; its ___version___ file gives it the real version.
+override_dh_auto_configure:
+	echo $(DEB_VERSION_UPSTREAM) > ___version___
+	dh_auto_configure

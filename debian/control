@@ -1,7 +1,7 @@
 Source: katversion
 Section: python
 Priority: optional
-Maintainer: KERN Suite <KERN packaging <packaging@kernsuite.info>
+Maintainer: KERN packaging <packaging@kernsuite.info>
 Build-Depends: debhelper-compat (= 13),
  dh-python,
  python3-all,
@@ -16,7 +16,7 @@ Vcs-Browser: https://github.com/kernsuite-debian/katversion
 X-Python3-Version: >= 3.12
 
 Package: python3-katversion
-Architecture: any
+Architecture: all
 Depends: ${misc:Depends}, ${python3:Depends}, python3-packaging
 Description: Provides proper versioning for Python3 packages
  The katversion package provides proper versioning for Python packages as
@@ -25,6 +25,6 @@ Description: Provides proper versioning for Python3 packages
  traceability when imported (no dependency on what pkg_resources thinks!).
 
 Package: katversion
-Architecture: any
+Architecture: all
 Depends: ${misc:Depends}, python3-katversion
 Description: Provides proper versioning for Python3 packages

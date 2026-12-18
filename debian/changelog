@@ -1,3 +1,12 @@
+katversion (1.3-2kern1) resolute; urgency=medium
+
+  [ Athanaseus Javas Ramaila ]
+  * Build for resolute.
+  * Fix the Maintainer field; build as Architecture: all.
+  * Report the real version, not 0.0+unknown.
+
+ -- KERN packaging <packaging@kernsuite.info>  Fri, 18 Dec 2026 10:04:40 +0200
+
 katversion (1.3-1kern1) noble; urgency=medium
 
   [ Athanaseus Javas Ramaila ]
